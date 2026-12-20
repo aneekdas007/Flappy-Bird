@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title>Flappy Bird</title>
+</head>
+<body>
+	<div class="notifyBox hidden" id="notifyBox">
+		<div id="notifyText">Game Over!</div>
+		<div class="notifyScores">
+			Your Score: <span id="notifyScore"></span>
+			<br>
+			High Score: <span id="notifyHighScore"></span>
+		</div>
+		<button id="replay" class="start">Replay!</button>
+	</div>
+	<div class="introBox" id="introBox">
+		<img src="images/logo.png" class="logo">
+		<div class="instruction">Press <span class="arrowKeys">Up Arrow Key</span> or <span class="arrowKeys">Spacebar</span> to fly</div>
+		<button class="start" id="start">Play!</button>
+	</div>
+	<div class="playBox hidden" id="playBox">
+		<canvas id="cnv2" width="840" height="600"></canvas>
+		<canvas id="cnv" width="840" height="600"></canvas>
+		<div id="scoreBox">0</div>
+	</div>
+	<script type="text/javascript" src="script.js"></script>
+</body>
+</html>

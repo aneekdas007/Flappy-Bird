@@ -1,0 +1,121 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Agency FB';
+	user-select: none;
+}
+body{
+	background-image: linear-gradient(to bottom right, cyan, blue);
+	background-size: 100% 100vh;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	touch-action: manipulation;
+}
+.logo{
+	border-radius: 15px;
+	width: 60%;
+	height: auto;
+	display: block;
+	margin: auto;
+	margin-top: 20px;
+	box-shadow: 5px 10px 15px purple;
+}
+.instruction{
+	font-size: 40px;
+	font-weight: bold;
+	padding-top: 20px;
+	text-align: center;
+	font-family: 'Agency FB';
+}
+.instruction span{
+	color: #ffbe0a;
+}
+button.start{
+	border-radius: 50px;
+	display: block;
+	margin: 20px auto 40px auto;
+	font-size: 45px;
+	background-color: gold;
+	font-weight: bold;
+	text-align: center;
+	padding: 20px;
+	width: 30%;
+	cursor: pointer;
+	outline: none;
+	border: 3px solid purple;
+	font-family: 'Magneto';
+	color: #9200c7;
+	text-shadow: 5px 5px 5px violet;
+	transition: 0.2s ease-out;
+}
+button.start:hover{
+	transition: 0.2s ease-in;
+	background-color: #ffb61a;
+	box-shadow: 3px 3px 3px violet;
+}
+
+#cnv{
+	border-radius: 5px;
+	border: 2px solid black;
+	margin: 20px calc(50% - 430px);
+	z-index: 2;
+}
+#cnv2{
+	border-radius: 5px;
+	border: 2px solid black;
+	z-index: 1;
+	background-color: gray;
+	margin: 20px calc(50% - 430px);
+}
+canvas{
+	position: absolute;
+}
+#scoreBox{
+	width: 150px;
+	font-weight: bold;
+	color: white;
+	font-size: 60px;
+	text-align: center;
+	margin: 70px calc(50% - 85px);
+	position: absolute;
+	z-index: 2;
+}
+.notifyBox{
+	margin: 0;
+	border-radius: 20px;
+	background-color: #ffe66b;
+	color: white;
+	text-shadow: 3px 3px 3px black;
+	font-size: 60px;
+	text-align: center;
+	padding: 30px;
+	width: 400px;
+	position: fixed;
+	top: 150px;
+	left: calc(50% - 200px - 20px);
+	border: 5px solid purple;
+	box-shadow: 5px 5px 5px violet;
+	font-weight: bold;
+	font-family: 'Magneto';
+	z-index: 99;
+}
+#notifyText{
+	margin-bottom: 25px;
+}
+.notifyScores{
+	font-size: 30px;
+}
+#replay{
+	font-size: 30px;
+	padding: 10px;
+	width: 50%;
+	background-color: #ffbb00;
+}
+#replay:hover{
+	background-color: #ffa629;
+}
+
+.hidden{
+	display: none;
+}
