@@ -4,7 +4,7 @@ A browser-based Flappy Bird game built using **HTML, CSS, and JavaScript**. Cont
 
 ## 🎮 Live Demo
 
-[Play Flappy Bird](https://YOUR-VERCEL-LINK.vercel.app/)
+[Play Flappy Bird](https://flappy-bird-smoky-gamma.vercel.app/)
 
 ## ✨ Features
 
@@ -74,7 +74,7 @@ Flappy-Bird/
 
 The project is deployed using **Vercel**.
 
-[View Live Project](https://YOUR-VERCEL-LINK.vercel.app/)
+[View Live Project](https://flappy-bird-smoky-gamma.vercel.app/)
 
 ---
 
